@@ -5,8 +5,8 @@
 | column name     | data type | details                         |
 |-----------------|-----------|---------------------------------|
 | id              | integer         | not null, primary key     |
-| firstName       | integer         | not null,                 |
-| lastName        | integer         | not null,                 |
+| firstName       | integer         | not null                  |
+| lastName        | integer         | not null                  |
 | email           | string          | not null, unique          |
 | hashedPassword  | string.binary   | not null                  |
 | created_at      | datetime        | not null                  |
@@ -18,12 +18,12 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | name               | string    | not null, unique      |
-| description        | string    | not null,             |
+| description        | string    | not null.             |
 | category_id        | integer   | not null, foreign key |
-| pilot              | string    | not null,             |
-| pilot_description  | string    | not null,             |
-| yearBuilt          | string    | not null,             |
-| refillMiles        | integer   | not null,             |
+| pilot              | string    | not null              |
+| pilot_description  | string    | not null              |
+| yearBuilt          | string    | not null              |
+| refillMiles        | integer   | not null              |
 | created_at         | datetime  | not null              |
 | updated-at         | datetime  | not null              |
 
@@ -35,7 +35,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name          | string    | not null              |
-| description   | string    | not null,             |
+| description   | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
@@ -46,7 +46,7 @@
 | id            | integer   | not null, primary key |
 | content       | string    | not null              |
 | user_Id       | integer   | not null, foreign key |
-| rating        | integer   | not null,             |
+| rating        | integer   | not null              |
 | plane_Id      | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
@@ -75,10 +75,10 @@
 | content       | string    | not null              |
 | user_Id       | integer   | not null, foreign key |
 | plane_Id      | integer   | not null, foreign key |
-| start_date    | datetime  | not null,             |
-| end_date      | datetime  | not null,             |
+| start_date    | datetime  | not null              |
+| end_date      | datetime  | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `userId` references `Users` table
-* `planeId` references `Planes` table
+* `user_Id` references `Users` table
+* `plane_Id` references `Planes` table
