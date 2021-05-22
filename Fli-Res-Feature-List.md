@@ -41,8 +41,8 @@
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* User can choose a plane and pilot seperately, and search functionality will depend on availability for both. 
+* User can choose a plane and pilot separately, and search functionality will depend on availability for both. 
 * Users can upload their own planes, and identify themselves as pilots available for flying.
 * Integrate API to determine specific information about flying like gas cost, time, airports etc... 
-* Integrate API to allow peopel to easily search for planes while uploading them as options. 
+* Integrate API to allow people to easily search for planes while uploading them as options. 
 * Develop secondary market where users can book a plane and offer up seats on their journey to others for a chosen rate.
