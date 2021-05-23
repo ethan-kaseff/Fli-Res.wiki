@@ -22,6 +22,8 @@
 | category_id        | integer   | not null, foreign key |
 | year_built         | string    | not null              |
 | refill_miles       | integer   | not null              |
+| state.             | string    | not null              |
+| zip_code           | integer   | not null              |
 | created_at         | datetime  | not null              |
 | updated-at         | datetime  | not null              |
 
