@@ -11,7 +11,7 @@
 | email            | string          | not null, unique          |
 | hashed_password  | string.binary   | not null                  |
 | created_at       | datetime        | not null                  |
-| updated-at       | datetime        | not null                  |
+| updated_at       | datetime        | not null                  |
 
 ## `Planes`
 
@@ -26,7 +26,7 @@
 | state.             | string    | not null              |
 | zip_code           | integer   | not null              |
 | created_at         | datetime  | not null              |
-| updated-at         | datetime  | not null              |
+| updated_at         | datetime  | not null              |
 
 * `category_id` references `Categories` table
 
@@ -38,7 +38,7 @@
 | name          | string    | not null              |
 | description   | string    | not null              |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 ## `Pilots`
 
@@ -48,7 +48,7 @@
 | name          | string    | not null              |
 | description   | string    | not null              |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 ## `Reviews`
 
@@ -60,7 +60,7 @@
 | rating        | integer   | not null              |
 | plane_id      | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `user_id` references `Users` table
 * `plane_id` references `Planes` table
@@ -73,7 +73,7 @@
 | user_id       | integer   | not null, foreign key |
 | plane_id      | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `user_Id` references `Users` table
 * `plane_Id` references `Planes` table
@@ -89,7 +89,7 @@
 | start_date    | datetime  | not null              |
 | end_date      | datetime  | not null              |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `user_id` references `Users` table
 * `plane_id` references `Planes` table
@@ -102,7 +102,7 @@
 | pilot_id      | integer   | not null, foreign key |
 | plane_id      | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `pilot` references `Pilots` table
 * `plane_Id` references `Planes` table
