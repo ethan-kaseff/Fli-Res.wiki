@@ -83,7 +83,6 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
 | user_id       | integer   | not null, foreign key |
 | plane_id      | integer   | not null, foreign key |
 | start_date    | datetime  | not null              |
