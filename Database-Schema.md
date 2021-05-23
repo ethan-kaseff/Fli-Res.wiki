@@ -103,7 +103,7 @@
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
-* `pilot` references `Pilots` table
+* `pilot_id` references `Pilots` table
 * `plane_Id` references `Planes` table
 
 
